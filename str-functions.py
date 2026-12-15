@@ -1,0 +1,10 @@
+name = ("waleed")
+
+print(len(name))
+print(name.endswith("d"))
+print(name.startswith("B"))
+print(name.capitalize())
+print(name.find("a"))
+print(name.upper())
+print(name.lower())
+print(name.replace("waleed", "kamran"))
